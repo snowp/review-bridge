@@ -1,0 +1,3 @@
+# Copied to ~/.config/leaf/config.toml by install.py when you have none.
+[diff]
+layout = "inline"   # unified, one column; `i` switches to side-by-side
